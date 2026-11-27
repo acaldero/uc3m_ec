@@ -373,7 +373,8 @@
                 <td class="align-middle" rowspan="2">L6.- Sistemas de Entrada/Salida</td>
                 <td class="align-middle" rowspan="2">
                     <ol class="p-2">
-                        <li><a href="https://acaldero.github.io/uc3m_ec/transparencias/t6-es.pdf"><u>Sistema de E/S</u></a></li>
+                        <li> <a href="https://acaldero.github.io/uc3m_ec/transparencias/t6-es-1.pdf">Sistema de E/S</a></li>
+                        <li> <a href="https://acaldero.github.io/uc3m_ec/transparencias/t6-es-2.pdf">Discos</a></li>
                     </ol>
                 </td>
                 <td rowspan="2">
